@@ -1,6 +1,6 @@
 # DevOps Pipeline Demo
 
-![CI/CD](https://github.com/hkstew/devops-pipeline-demo/actions/workflows/ci-cd.yml/badge.svg)
+![CI/CD](https://github.com/hkstew/CI-CD-piplines/actions/workflows/ci-cd.yml/badge.svg)
 ![Docker](https://img.shields.io/badge/docker-ready-blue?logo=docker)
 ![Python](https://img.shields.io/badge/python-3.12-blue?logo=python)
 
